@@ -142,5 +142,5 @@ app.get("/download/:filename", (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`\n🚀 Server running at http://localhost:${PORT}\n`);
+  console.log(`Server running at http://localhost:${PORT}\n`);
 });
